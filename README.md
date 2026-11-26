@@ -15,10 +15,6 @@
   </a>
 </p>
 
-<p align="center">
-  <i>Building machine learning internals and low-level systems from first principles.<br>Working primarily in Python, C/C++, and Rust on Arch Linux.</i>
-</p>
-
 </div>
 
 <br>
@@ -28,7 +24,7 @@
 <table>
   <tr>
     <td width="25%"><b>Languages</b></td>
-    <td width="75%"><code>Python</code> · <code>C</code> · <code>C++</code> · <code>Rust</code> · <code>Bash</code> · <code>SQL</code> · <code>AutoHotkey v2</code></td>
+    <td width="75%"><code>Python</code> · <code>C</code> · <code>C++</code> · <code>Rust</code> · <code>TypeScript</code> · <code>Bash</code> · <code>SQL</code> · <code>AutoHotkey v2</code></td>
   </tr>
   <tr>
     <td width="25%"><b>AI & Data</b></td>
@@ -36,7 +32,50 @@
   </tr>
   <tr>
     <td width="25%"><b>Systems & Tools</b></td>
-    <td width="75%"><code>Arch Linux</code> · <code>Git</code> · <code>Neovim</code> · <code>CMake</code> · <code>Data Structures & Algorithms</code></td>
+    <td width="75%"><code>Arch Linux</code> · <code>Git</code> · <code>Neovim</code> · <code>CMake</code> · <code>GitHub Actions</code> · <code>Data Structures & Algorithms</code></td>
+  </tr>
+</table>
+
+<br>
+
+### `~/projects`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/Hybrid-0.1-85M">Hybrid-0.1-85M</a></b><br>
+      <sub>Custom 85M causal LLM trained from scratch with a standalone C++ inference engine featuring AVX2/OpenMP kernels, sub-microsecond KV-cache rollback, and lossless speculative decoding.</sub><br><br>
+      <code>Python</code> <code>C++</code> <code>PyTorch</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/mundus-0.1-85-230M">mundus-0.1-85-230M</a></b><br>
+      <sub>Autonomous causal transformer world model (85M/230M) and neural game engine simulating physics and game dynamics purely in latent imagination.</sub><br><br>
+      <code>Python</code> <code>PyTorch</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/tensile">tensile</a></b><br>
+      <sub>Deep learning framework built from scratch in pure NumPy: custom autograd engine, layers, optimizers, training loops, and an interactive visualizer.</sub><br><br>
+      <code>Python</code> <code>NumPy</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/c-reef">c-reef</a></b><br>
+      <sub>Zero-dependency, 30 FPS terminal ASCII aquarium in pure C99 with a double-buffered ANSI renderer, autonomous physics, and procedural underwater acoustics.</sub><br><br>
+      <code>C99</code> <code>POSIX</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/rusty-synth">rusty-synth</a></b><br>
+      <sub>Low-latency, polyphonic terminal synthesizer and real-time ASCII audio visualizer written in pure Rust.</sub><br><br>
+      <code>Rust</code> <code>Audio DSP</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/kgb">kgb</a></b><br>
+      <sub>Browser-based GBA ROM extractor from 3DS Virtual Console CIA files with GBA-to-NDS wrapper packing and custom DS banner generation.</sub><br><br>
+      <code>TypeScript</code>
+    </td>
   </tr>
 </table>
 
@@ -45,18 +84,6 @@
 ### `~/working-toward`
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Deep Learning Framework from Scratch</b><br>
-      <sub>Custom autograd engine with manual backpropagation and a NumPy-only neural network trained on MNIST, benchmarked directly against PyTorch.</sub><br><br>
-      <code>Python</code> <code>NumPy</code>
-    </td>
-    <td width="50%" valign="top">
-      <b>GPT from Scratch</b><br>
-      <sub>Byte-pair encoding (BPE) tokenizer and decoder-only transformer featuring hand-written multi-head attention, positional encoding, and training loops.</sub><br><br>
-      <code>Python</code> <code>PyTorch</code>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <b>Retro Game RL Agent</b><br>
