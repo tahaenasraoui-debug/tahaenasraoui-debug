@@ -4,6 +4,9 @@
 **Mathematics & Computer Science @ FSR Rabat** · **AI/ML & Low-Level Systems**
 
 <p align="center">
+  <a href="https://github.com/tahaenasraoui-debug/taha">
+    <img src="https://img.shields.io/badge/Portfolio-taha-2753E8?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/mohamed-taha-enasraoui-665a92231/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -17,8 +20,6 @@
 
 </div>
 
-<br>
-
 ### `~/skills`
 
 <table>
@@ -27,16 +28,14 @@
     <td width="75%"><code>Python</code> · <code>C</code> · <code>C++</code> · <code>Rust</code> · <code>TypeScript</code> · <code>Bash</code> · <code>SQL</code> · <code>AutoHotkey v2</code></td>
   </tr>
   <tr>
-    <td width="25%"><b>AI & Data</b></td>
-    <td width="75%"><code>PyTorch</code> · <code>NumPy</code> · <code>Deep Learning</code> · <code>Machine Learning</code> · <code>Linear Algebra</code></td>
+    <td width="25%"><b>AI &amp; Data</b></td>
+    <td width="75%"><code>PyTorch</code> · <code>NumPy</code> · <code>WebGPU</code> · <code>Deep Learning</code> · <code>Machine Learning</code> · <code>Linear Algebra</code></td>
   </tr>
   <tr>
-    <td width="25%"><b>Systems & Tools</b></td>
-    <td width="75%"><code>Arch Linux</code> · <code>Git</code> · <code>Neovim</code> · <code>CMake</code> · <code>GitHub Actions</code> · <code>Data Structures & Algorithms</code></td>
+    <td width="25%"><b>Systems &amp; Tools</b></td>
+    <td width="75%"><code>Arch Linux</code> · <code>Git</code> · <code>Neovim</code> · <code>CMake</code> · <code>GitHub Actions</code> · <code>Data Structures &amp; Algorithms</code></td>
   </tr>
 </table>
-
-<br>
 
 ### `~/projects`
 
@@ -60,26 +59,48 @@
       <code>Python</code> <code>NumPy</code>
     </td>
     <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/vault-ledger">vault-ledger</a></b><br>
+      <sub>Air-gapped Rust and Tauri desktop ledger extracting invoice data offline with an embedded Gemma 2B GGUF model.</sub><br><br>
+      <code>Rust</code> <code>Tauri</code> <code>Local LLM</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/pyrowatch-core">pyrowatch-core</a></b><br>
+      <sub>Client-side geospatial wildfire telemetry tracker, Rothermel fire-spread engine, and 2D Gaussian smoke dispersion simulator in a Neovim TUI shell.</sub><br><br>
+      <code>TypeScript</code> <code>React</code> <code>GIS</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/kinetictype-cv">kinetictype-cv</a></b><br>
+      <sub>60 FPS computer-vision typing coach tracking all ten fingers via MediaPipe webcam landmarks with adaptive per-key weakness drills.</sub><br><br>
+      <code>TypeScript</code> <code>MediaPipe</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <b><a href="https://github.com/tahaenasraoui-debug/c-reef">c-reef</a></b><br>
       <sub>Zero-dependency, 30 FPS terminal ASCII aquarium in pure C99 with a double-buffered ANSI renderer, autonomous physics, and procedural underwater acoustics.</sub><br><br>
       <code>C99</code> <code>POSIX</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/tahaenasraoui-debug/rusty-synth">rusty-synth</a></b><br>
       <sub>Low-latency, polyphonic terminal synthesizer and real-time ASCII audio visualizer written in pure Rust.</sub><br><br>
       <code>Rust</code> <code>Audio DSP</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/tahaenasraoui-debug/kgb">kgb</a></b><br>
       <sub>Browser-based GBA ROM extractor from 3DS Virtual Console CIA files with GBA-to-NDS wrapper packing and custom DS banner generation.</sub><br><br>
-      <code>TypeScript</code>
+      <code>TypeScript</code> <code>React</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/tahaenasraoui-debug/paper-scalpel">paper-scalpel</a></b><br>
+      <sub>Layout-aware academic PDF parser for citation-grounded analysis and structured extraction with local LLMs.</sub><br><br>
+      <code>Python</code> <code>PDF</code>
     </td>
   </tr>
 </table>
-
-<br>
 
 ### `~/working-toward`
 
@@ -91,7 +112,7 @@
       <code>Python</code> <code>PyTorch</code>
     </td>
     <td width="50%" valign="top">
-      <b>CHIP-8 & Game Boy Emulator</b><br>
+      <b>CHIP-8 &amp; Game Boy Emulator</b><br>
       <sub>Low-level hardware emulation implementing the fetch-decode-execute cycle, memory banking, and PPU timing to boot and run commercial ROMs.</sub><br><br>
       <code>C</code> <code>Rust</code>
     </td>
@@ -104,5 +125,3 @@
     </td>
   </tr>
 </table>
-
-<br>
