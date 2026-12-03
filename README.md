@@ -101,27 +101,3 @@
     </td>
   </tr>
 </table>
-
-### `~/working-toward`
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Retro Game RL Agent</b><br>
-      <sub>DQN and PPO reinforcement learning agents trained to beat classic games via emulator environments, complete with training curves and replay telemetry.</sub><br><br>
-      <code>Python</code> <code>PyTorch</code>
-    </td>
-    <td width="50%" valign="top">
-      <b>CHIP-8 &amp; Game Boy Emulator</b><br>
-      <sub>Low-level hardware emulation implementing the fetch-decode-execute cycle, memory banking, and PPU timing to boot and run commercial ROMs.</sub><br><br>
-      <code>C</code> <code>Rust</code>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <b>Ray Tracer from Scratch</b><br>
-      <sub>First-principles path tracer rendering spheres, reflections, refraction, soft shadows, and depth of field using pure vector math with zero graphics libraries.</sub><br><br>
-      <code>Python</code> <code>C</code>
-    </td>
-  </tr>
-</table>
