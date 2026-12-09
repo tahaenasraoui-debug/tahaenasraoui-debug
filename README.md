@@ -27,7 +27,7 @@ Math & CS student at FSR Rabat. I build language models, world models, and low-l
 #### Recently pushed
 
 <!-- recent_pushes starts -->
-- [Hybrid-0.1-85M](https://github.com/tahaenasraoui-debug/Hybrid-0.1-85M) - 2026-12-08
+- [Hybrid-0.1-85M](https://github.com/tahaenasraoui-debug/Hybrid-0.1-85M) - 2026-12-09
 - [Verdant-Knight](https://github.com/tahaenasraoui-debug/Verdant-Knight) - 2026-12-07
 - [micro-rag](https://github.com/tahaenasraoui-debug/micro-rag) - 2026-12-06
 - [kgb](https://github.com/tahaenasraoui-debug/kgb) - 2026-12-06
