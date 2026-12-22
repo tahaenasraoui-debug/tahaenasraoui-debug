@@ -27,11 +27,11 @@ Math & CS student at FSR Rabat. I build language models, world models, and low-l
 #### Recently pushed
 
 <!-- recent_pushes starts -->
-- [micro-rag](https://github.com/tahaenasraoui-debug/micro-rag) - 2026-12-20
-- [Hybrid-0.1-85M](https://github.com/tahaenasraoui-debug/Hybrid-0.1-85M) - 2026-12-19
-- [kinetictype-cv](https://github.com/tahaenasraoui-debug/kinetictype-cv) - 2026-12-14
-- [paper-scalpel](https://github.com/tahaenasraoui-debug/paper-scalpel) - 2026-12-13
-- [Verdant-Knight](https://github.com/tahaenasraoui-debug/Verdant-Knight) - 2026-12-07
+- [pyrowatch-core](https://github.com/tahaenasraoui-debug/pyrowatch-core) - 2026-12-22
+- [Hybrid-0.1-85M](https://github.com/tahaenasraoui-debug/Hybrid-0.1-85M) - 2026-12-22
+- [makefud-app](https://github.com/tahaenasraoui-debug/makefud-app) - 2026-12-22
+- [Open-source-book-downloader](https://github.com/tahaenasraoui-debug/Open-source-book-downloader) - 2026-12-22
+- [kgb](https://github.com/tahaenasraoui-debug/kgb) - 2026-12-22
 <!-- recent_pushes ends -->
 
 #### Stack
