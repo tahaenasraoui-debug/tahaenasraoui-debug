@@ -27,7 +27,7 @@ Math & CS student at FSR Rabat. I build language models, world models, and low-l
 #### Recently pushed
 
 <!-- recent_pushes starts -->
-- [pyrowatch-core](https://github.com/tahaenasraoui-debug/pyrowatch-core) - 2026-12-24
+- [pyrowatch-core](https://github.com/tahaenasraoui-debug/pyrowatch-core) - 2026-12-25
 - [gladiator-stream](https://github.com/tahaenasraoui-debug/gladiator-stream) - 2026-12-23
 - [Verdant-Knight](https://github.com/tahaenasraoui-debug/Verdant-Knight) - 2026-12-23
 - [tensile](https://github.com/tahaenasraoui-debug/tensile) - 2026-12-23
