@@ -1,6 +1,6 @@
 ### Mohamed Taha Enasraoui
 
-Math & CS student at FSR Rabat. I build language models, world models, and low-level systems from scratch in Python, C++, Rust, and C. Looking for Summer 2027 internships in ML systems, inference, or quant engineering.
+Math & CS student at FSR Rabat. I build language models, world models, and low-level systems from scratch in Python, C++, Rust, and C.
 
 <p>
   <samp>
