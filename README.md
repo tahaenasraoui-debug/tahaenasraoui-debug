@@ -15,7 +15,7 @@ Math & CS student at FSR Rabat. I build language models, world models, and low-l
 
 #### Selected work
 
-- [**Hybrid-0.1-85M**](https://github.com/tahaenasraoui-debug/Hybrid-0.1-85M) ([weights](https://huggingface.co/Tahary/Hybrid-0.1-85M)): 85M causal LLM trained from scratch + standalone C++ AVX2/OpenMP engine (`0.21 us` KV-cache rollback, `418x` faster than PyTorch, `1.000000` cosine match).
+- [**Hybrid-0.1-85M**](https://github.com/tahaenasraoui-debug/Hybrid-0.1-85M) ([weights](https://huggingface.co/Tahary/Hybrid-0.1-85M)): 85M causal LLM trained from scratch and used as the draft model for speculative decoding. It makes Qwen2.5-1.5B generate `1.23x` faster on a GTX 1050 with identical greedy output. Includes a C++ AVX2/OpenMP CPU engine.
 - [**mundus-0.1-85-230M**](https://github.com/tahaenasraoui-debug/mundus-0.1-85-230M) ([weights](https://huggingface.co/Tahary/mundus-0.1-world-model)): VQ-VAE and causal transformer world model (85M/230M) simulating physics and retro games purely in latent space.
 - [**micro-rag**](https://github.com/tahaenasraoui-debug/micro-rag): Pure safe Rust (`#![forbid(unsafe_code)]`) semantic cache and embedded HNSW vector index with a crash-safe binary WAL (`5,914 QPS`, `100%` Recall@10).
 - [**tensile**](https://github.com/tahaenasraoui-debug/tensile) ([sandbox](https://tahaenasraoui-debug.github.io/tensile/)): Reverse-mode autograd and deep learning framework written in pure NumPy, with an in-browser neural playground.
