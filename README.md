@@ -27,8 +27,8 @@ Math & CS student at FSR Rabat. I build language models, world models, and low-l
 #### Recently pushed
 
 <!-- recent_pushes starts -->
+- [pyrowatch-core](https://github.com/tahaenasraoui-debug/pyrowatch-core) - 2026-12-29
 - [halfset](https://github.com/tahaenasraoui-debug/halfset) - 2026-12-28
-- [pyrowatch-core](https://github.com/tahaenasraoui-debug/pyrowatch-core) - 2026-12-28
 - [Hybrid-0.1-85M](https://github.com/tahaenasraoui-debug/Hybrid-0.1-85M) - 2026-12-27
 - [taha](https://github.com/tahaenasraoui-debug/taha) - 2026-12-27
 - [makefud-app](https://github.com/tahaenasraoui-debug/makefud-app) - 2026-12-27
